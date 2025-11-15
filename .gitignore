@@ -1,0 +1,41 @@
+# --- Python & Virtual Env ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# --- Environment Variables (CRITICAL) ---
+.env
+.env.local
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+# Keep config.toml if it just has theme settings, ignore if it has creds
+
+# --- Project Data (Don't upload user reports or outputs) ---
+assets/input_reports/*
+assets/output_estimates/*
+assets/chrome_drivers/
+
+# --- Logs ---
+*.log
+src/utils/logs/
+
+# --- WebDriver ---
+# If you download drivers locally
+chromedriver
+geckodriver
+
+# --- Temporary Files ---
+*.pdf_part
+temp/
